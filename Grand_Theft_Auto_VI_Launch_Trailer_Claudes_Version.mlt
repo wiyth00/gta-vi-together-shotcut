@@ -78,13 +78,13 @@
   <chain id="bed" out="00:00:27.967">
     <property name="length">840</property>
     <property name="eof">pause</property>
-    <property name="resource">Media/Trailer_Audio_Claude_Score_V7.wav</property>
+    <property name="resource">Media/Trailer_Audio_Claude_Score_V7_1.wav</property>
     <property name="mlt_service">avformat</property>
     <property name="seekable">1</property>
     <property name="audio_index">0</property>
     <property name="video_index">-1</property>
     <property name="mute_on_pause">0</property>
-    <property name="shotcut:caption">Claude score V7 — song sections chosen for the picture</property>
+    <property name="shotcut:caption">Claude score V7.1 — song stems + isolated trailer voices</property>
     <property name="shotcut:skipConvert">1</property>
     <property name="meta.media.nb_streams">1</property>
     <property name="meta.media.0.stream.type">audio</property>
@@ -108,7 +108,7 @@
   </chain>
   <playlist id="audio_bed">
     <property name="shotcut:audio">1</property>
-    <property name="shotcut:name">A1 — Sync-locked candidate V3 polish bed (Rockstar 4K)</property>
+    <property name="shotcut:name">A1 — Claude score (song stems) + isolated trailer voices</property>
     <entry producer="bed" in="00:00:00.000" out="00:00:27.967" />
     <filter id="filter1">
       <property name="iec_scale">1</property>
@@ -1479,29 +1479,29 @@
   </producer>
   <playlist id="video">
     <property name="shotcut:video">1</property>
-    <property name="shotcut:name">V1 — Together V4 picture edit</property>
-    <entry producer="clip0" in="00:00:03.067" out="00:00:05.000" />
-    <entry producer="clip1" in="00:00:26.367" out="00:00:27.800" />
-    <entry producer="clip2" in="00:00:36.467" out="00:00:37.967" />
-    <entry producer="clip3" in="00:01:07.067" out="00:01:08.500" />
-    <entry producer="clip4" in="00:00:46.967" out="00:00:47.900" />
-    <entry producer="clip14" in="00:01:12.767" out="00:01:13.733" />
-    <entry producer="clip5" in="00:00:48.900" out="00:00:50.033" />
-    <entry producer="clip6" in="00:00:55.433" out="00:00:57.033" />
-    <entry producer="clip9" in="00:00:35.067" out="00:00:36.433" />
-    <entry producer="clip10" in="00:00:52.967" out="00:00:53.900" />
-    <entry producer="clip11" in="00:00:38.000" out="00:00:38.900" />
-    <entry producer="clip12" in="00:01:11.067" out="00:01:12.033" />
-    <entry producer="clip13" in="00:01:12.067" out="00:01:12.733" />
-    <entry producer="clip7" in="00:00:59.900" out="00:01:00.867" />
-    <entry producer="clip15" in="00:01:08.533" out="00:01:09.700" />
-    <entry producer="clip16" in="00:01:09.933" out="00:01:10.633" />
-    <entry producer="clip17" in="00:01:14.100" out="00:01:16.500" />
-    <entry producer="clip18" in="00:01:16.533" out="00:01:17.233" />
-    <entry producer="clip18b" in="00:01:18.333" out="00:01:20.667" />
-    <entry producer="clip19" in="00:01:20.700" out="00:01:23.000" />
-    <entry producer="clip20" in="00:01:28.000" out="00:01:29.967" />
-    <entry producer="logo_hold" in="00:00:00.000" out="00:00:00.967" />
+    <property name="shotcut:name">V1 — Picture edit (V7.1)</property>
+    <entry producer="clip0" in="92" out="150" />
+    <entry producer="clip1" in="791" out="834" />
+    <entry producer="clip2" in="1094" out="1139" />
+    <entry producer="clip3" in="2012" out="2055" />
+    <entry producer="clip4" in="1409" out="1437" />
+    <entry producer="clip14" in="2183" out="2212" />
+    <entry producer="clip5" in="1467" out="1507" />
+    <entry producer="clip6" in="1669" out="1711" />
+    <entry producer="clip9" in="1052" out="1093" />
+    <entry producer="clip10" in="1589" out="1617" />
+    <entry producer="clip11" in="1140" out="1167" />
+    <entry producer="clip12" in="2132" out="2161" />
+    <entry producer="clip13" in="2162" out="2175" />
+    <entry producer="clip7" in="1797" out="1824" />
+    <entry producer="clip15" in="2056" out="2097" />
+    <entry producer="clip16" in="2098" out="2125" />
+    <entry producer="clip17" in="2226" out="2295" />
+    <entry producer="clip18" in="2296" out="2309" />
+    <entry producer="clip18b" in="2362" out="2420" />
+    <entry producer="clip19" in="2421" out="2510" />
+    <entry producer="clip20" in="2640" out="2699" />
+    <entry producer="logo_hold" in="0" out="29" />
     <filter id="filter4">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.3.audio_level.</property>
@@ -1518,7 +1518,7 @@
     <blank length="00:00:28.033" />
   </playlist>
   <producer id="slate_plate">
-    <property name="length">59</property>
+    <property name="length">79</property>
     <property name="eof">pause</property>
     <property name="resource">Media/Slate_Clean_Plate_4K.mov</property>
     <property name="mlt_service">avformat</property>
@@ -1541,9 +1541,9 @@
   <playlist id="slate_patch_track">
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V3 — Slate clean plate</property>
-    <blank length="00:00:25.033" />
-    <entry producer="slate_plate" in="00:00:00.000" out="00:00:01.933" />
-    <blank length="00:00:03.000" />
+    <blank length="731" />
+    <entry producer="slate_plate" in="0" out="78" />
+    <blank length="90" />
   </playlist>
   <chain id="slate_ps5" out="00:01:29.133">
     <property name="length">2675</property>
@@ -1622,9 +1622,72 @@
   <playlist id="slate_ps5_track">
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V4 — Slate PS5 logo (Lighten)</property>
-    <blank length="00:00:25.033" />
-    <entry producer="slate_ps5" in="00:01:21.067" out="00:01:23.000" />
-    <blank length="00:00:03.000" />
+    <blank length="731" />
+    <entry producer="slate_ps5" in="2432" out="2510" />
+    <blank length="90" />
+  </playlist>
+  <chain id="clip18_fade" out="00:01:29.133">
+    <property name="length">2675</property>
+    <property name="eof">pause</property>
+    <property name="resource">Media/Trailer_Source_Rockstar_4K.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="seekable">1</property>
+    <property name="audio_index">-1</property>
+    <property name="video_index">0</property>
+    <property name="mute_on_pause">0</property>
+    <property name="shotcut:caption">Logo reveal tail (fades out over the glide)</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="vstream">0</property>
+    <property name="astream">-1</property>
+    <property name="meta.media.nb_streams">3</property>
+    <property name="meta.media.0.stream.type">video</property>
+    <property name="meta.media.0.stream.frame_rate">30</property>
+    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.width">3840</property>
+    <property name="meta.media.0.codec.height">2160</property>
+    <property name="meta.media.0.codec.rotate">0</property>
+    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.colorspace">709</property>
+    <property name="meta.media.0.codec.name">h264</property>
+    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+    <property name="meta.media.0.codec.bit_rate">69921926</property>
+    <property name="meta.attr.0.stream.language.markup">eng</property>
+    <property name="meta.attr.0.stream.handler_name.markup">Apple Video Media Handler</property>
+    <property name="meta.attr.0.stream.encoder.markup">Lavc62.11.100 libx264</property>
+    <property name="meta.attr.0.stream.timecode.markup">00:00:00:00</property>
+    <property name="meta.media.1.stream.type">audio</property>
+    <property name="meta.media.1.codec.sample_fmt">fltp</property>
+    <property name="meta.media.1.codec.sample_rate">48000</property>
+    <property name="meta.media.1.codec.channels">2</property>
+    <property name="meta.media.1.codec.layout">stereo</property>
+    <property name="meta.media.1.codec.name">aac</property>
+    <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
+    <property name="meta.media.1.codec.bit_rate">208653</property>
+    <property name="meta.attr.1.stream.language.markup">eng</property>
+    <property name="meta.attr.1.stream.handler_name.markup">Apple Sound Media Handler</property>
+    <property name="meta.attr.major_brand.markup">isom</property>
+    <property name="meta.attr.minor_version.markup">512</property>
+    <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+    <property name="meta.attr.encoder.markup">Lavf62.3.100</property>
+    <property name="meta.media.sample_aspect_num">1</property>
+    <property name="meta.media.sample_aspect_den">1</property>
+    <property name="meta.media.frame_rate_num">30</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">709</property>
+    <property name="meta.media.color_trc">2</property>
+    <property name="meta.media.has_b_frames">2</property>
+    <property name="meta.media.width">3840</property>
+    <property name="meta.media.height">2160</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">mpeg</property>
+  </chain>
+  <playlist id="logo_dissolve_track">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V5 — Logo dissolve</property>
+    <blank length="661" />
+    <entry producer="clip18_fade" in="2310" out="2313" />
+    <blank length="235" />
   </playlist>
   <tractor id="tractor0" title="Shotcut version 26.9.28" in="00:00:00.000" out="00:00:29.967">
     <property name="shotcut">1</property>
@@ -1633,7 +1696,7 @@
     <property name="shotcut:trackHeight">80</property>
     <property name="shotcut:scaleFactor">3.2</property>
     <property name="shotcut:name">Grand Theft Auto VI Launch Trailer (Claude's Version)</property>
-    <property name="shotcut:projectNotes">Read START_HERE.md and DESKTOP_HANDOFF.md. Final: exactly 900 frames at 30 fps. PlayStation bumper starts 27.000 s with music underneath its silent lead-in. Independent trailer and PlayStation audio. Stereo source mix, not isolated dialogue/music. Reference MP4 is separately mastered.</property>
+    <property name="shotcut:projectNotes">Grand Theft Auto VI Launch Trailer (Claude's Version), V7.1. Exactly 900 frames at 30 fps, 3840x2160. Music: studio track Flower In A Hurricane, reworked from Demucs stems (Editing/REMIX_NOTES.md, Editing/V7_1_NOTES.md). Voices: trailer dialogue and voiceover with the song subtracted, then cleaned with Demucs. The PlayStation bumper starts at 27.000 s with its own audio. Keep the Media folder beside this project.</property>
     <property name="shotcut:skipConvert">0</property>
     <property name="shotcut:processingMode">Native8Cpu</property>
     <track producer="background" />
@@ -1643,6 +1706,7 @@
     <track producer="video_overlay" hide="audio" />
     <track producer="slate_patch_track" hide="audio" />
     <track producer="slate_ps5_track" hide="audio" />
+    <track producer="logo_dissolve_track" hide="audio" />
     <transition id="transition0" out="00:00:29.967">
       <property name="a_track">0</property>
       <property name="b_track">1</property>
@@ -1704,6 +1768,16 @@
       <property name="rotate_center">0</property>
       <property name="mlt_service">qtblend</property>
       <property name="always_active">1</property>
+    </transition>
+    <transition id="transition_logo_dissolve" out="899">
+      <property name="a_track">0</property>
+      <property name="b_track">7</property>
+      <property name="compositing">0</property>
+      <property name="distort">0</property>
+      <property name="rotate_center">0</property>
+      <property name="mlt_service">qtblend</property>
+      <property name="always_active">1</property>
+      <property name="rect">661=0 0 3840 2160 1;664=0 0 3840 2160 0</property>
     </transition>
   </tractor>
 </mlt>

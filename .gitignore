@@ -2,3 +2,5 @@
 ._*
 shotcut-*.mlt
 *.mlt.bak
+__pycache__/
+*.pyc
