@@ -78,13 +78,13 @@
   <chain id="bed" out="00:00:27.967">
     <property name="length">840</property>
     <property name="eof">pause</property>
-    <property name="resource">Media/Trailer_Audio_Claude_Score_V7_1.wav</property>
+    <property name="resource">Media/Trailer_Audio_Claude_Score_V7_2.wav</property>
     <property name="mlt_service">avformat</property>
     <property name="seekable">1</property>
     <property name="audio_index">0</property>
     <property name="video_index">-1</property>
     <property name="mute_on_pause">0</property>
-    <property name="shotcut:caption">Claude score V7.1 — song stems + isolated trailer voices</property>
+    <property name="shotcut:caption">V7.2 score — Chorus 1 + hype Verse 2 ('Let's take it fast') + cleaned voices</property>
     <property name="shotcut:skipConvert">1</property>
     <property name="meta.media.nb_streams">1</property>
     <property name="meta.media.0.stream.type">audio</property>
@@ -108,7 +108,7 @@
   </chain>
   <playlist id="audio_bed">
     <property name="shotcut:audio">1</property>
-    <property name="shotcut:name">A1 — Claude score (song stems) + isolated trailer voices</property>
+    <property name="shotcut:name">A1 — V7.2 hype score + cleaned trailer voices</property>
     <entry producer="bed" in="00:00:00.000" out="00:00:27.967" />
     <filter id="filter1">
       <property name="iec_scale">1</property>
@@ -1479,7 +1479,7 @@
   </producer>
   <playlist id="video">
     <property name="shotcut:video">1</property>
-    <property name="shotcut:name">V1 — Picture edit (V7.1)</property>
+    <property name="shotcut:name">V1 — Picture edit (V7.2)</property>
     <entry producer="clip0" in="92" out="150" />
     <entry producer="clip1" in="791" out="834" />
     <entry producer="clip2" in="1094" out="1139" />
@@ -1491,14 +1491,14 @@
     <entry producer="clip9" in="1052" out="1093" />
     <entry producer="clip10" in="1589" out="1617" />
     <entry producer="clip11" in="1140" out="1167" />
-    <entry producer="clip12" in="2132" out="2161" />
-    <entry producer="clip13" in="2162" out="2175" />
-    <entry producer="clip7" in="1797" out="1824" />
+    <entry producer="clip12" in="2132" out="2157" />
+    <entry producer="clip13" in="2162" out="2176" />
+    <entry producer="clip7" in="1797" out="1825" />
     <entry producer="clip15" in="2056" out="2097" />
     <entry producer="clip16" in="2098" out="2125" />
-    <entry producer="clip17" in="2226" out="2295" />
-    <entry producer="clip18" in="2296" out="2309" />
-    <entry producer="clip18b" in="2362" out="2420" />
+    <entry producer="clip17" in="2224" out="2295" />
+    <entry producer="clip18" in="2296" out="2325" />
+    <entry producer="clip18b" in="2378" out="2420" />
     <entry producer="clip19" in="2421" out="2510" />
     <entry producer="clip20" in="2640" out="2699" />
     <entry producer="logo_hold" in="0" out="29" />
@@ -1525,7 +1525,7 @@
     <property name="seekable">1</property>
     <property name="audio_index">-1</property>
     <property name="video_index">0</property>
-    <property name="shotcut:caption">Slate clean plate — hides Xbox and original PS5 logo</property>
+    <property name="shotcut:caption">Motion-tracked slate clean plate — hides Xbox and original PS5 logo</property>
     <filter id="filter_plate_pos">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
@@ -1545,85 +1545,25 @@
     <entry producer="slate_plate" in="0" out="78" />
     <blank length="90" />
   </playlist>
-  <chain id="slate_ps5" out="00:01:29.133">
-    <property name="length">2675</property>
+  <producer id="slate_ps5_logo" in="0" out="78">
+    <property name="length">79</property>
     <property name="eof">pause</property>
-    <property name="resource">Media/Trailer_Source_Rockstar_4K.mp4</property>
-    <property name="mlt_service">avformat</property>
+    <property name="resource">Media/Slate_PS5_Logo_4K.png</property>
+    <property name="ttl">79</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
     <property name="seekable">1</property>
-    <property name="audio_index">-1</property>
-    <property name="video_index">0</property>
-    <property name="mute_on_pause">0</property>
-    <property name="shotcut:caption">Slate PS5 logo — centred over CAPTURED ON PS5</property>
-    <property name="shotcut:skipConvert">1</property>
-    <property name="vstream">0</property>
-    <property name="astream">-1</property>
-    <property name="meta.media.nb_streams">3</property>
-    <property name="meta.media.0.stream.type">video</property>
-    <property name="meta.media.0.stream.frame_rate">30</property>
-    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
-    <property name="meta.media.0.codec.width">3840</property>
-    <property name="meta.media.0.codec.height">2160</property>
-    <property name="meta.media.0.codec.rotate">0</property>
-    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
-    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
-    <property name="meta.media.0.codec.colorspace">709</property>
-    <property name="meta.media.0.codec.name">h264</property>
-    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
-    <property name="meta.media.0.codec.bit_rate">69921926</property>
-    <property name="meta.attr.0.stream.language.markup">eng</property>
-    <property name="meta.attr.0.stream.handler_name.markup">Apple Video Media Handler</property>
-    <property name="meta.attr.0.stream.encoder.markup">Lavc62.11.100 libx264</property>
-    <property name="meta.attr.0.stream.timecode.markup">00:00:00:00</property>
-    <property name="meta.media.1.stream.type">audio</property>
-    <property name="meta.media.1.codec.sample_fmt">fltp</property>
-    <property name="meta.media.1.codec.sample_rate">48000</property>
-    <property name="meta.media.1.codec.channels">2</property>
-    <property name="meta.media.1.codec.layout">stereo</property>
-    <property name="meta.media.1.codec.name">aac</property>
-    <property name="meta.media.1.codec.long_name">AAC (Advanced Audio Coding)</property>
-    <property name="meta.media.1.codec.bit_rate">208653</property>
-    <property name="meta.attr.1.stream.language.markup">eng</property>
-    <property name="meta.attr.1.stream.handler_name.markup">Apple Sound Media Handler</property>
-    <property name="meta.attr.major_brand.markup">isom</property>
-    <property name="meta.attr.minor_version.markup">512</property>
-    <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
-    <property name="meta.attr.encoder.markup">Lavf62.3.100</property>
-    <property name="meta.media.sample_aspect_num">1</property>
-    <property name="meta.media.sample_aspect_den">1</property>
-    <property name="meta.media.frame_rate_num">30</property>
-    <property name="meta.media.frame_rate_den">1</property>
-    <property name="meta.media.colorspace">709</property>
-    <property name="meta.media.color_trc">2</property>
-    <property name="meta.media.has_b_frames">2</property>
+    <property name="format">1</property>
     <property name="meta.media.width">3840</property>
     <property name="meta.media.height">2160</property>
-    <property name="meta.media.aspect_ratio">1</property>
-    <property name="meta.media.color_range">mpeg</property>
-    <filter id="filter_ps5_crop">
-      <property name="rect">1360 1682 395 103 1</property>
-      <property name="radius">0</property>
-      <property name="color">#00000000</property>
-      <property name="mlt_service">qtcrop</property>
-      <property name="shotcut:filter">cropRectangle</property>
-    </filter>
-    <filter id="filter_ps5_shift">
-      <property name="background">color:#00000000</property>
-      <property name="mlt_service">affine</property>
-      <property name="shotcut:filter">affineSizePosition</property>
-      <property name="transition.fill">0</property>
-      <property name="transition.distort">0</property>
-      <property name="transition.rect">362 0 3840 2160 1</property>
-      <property name="transition.valign">top</property>
-      <property name="transition.halign">left</property>
-      <property name="transition.threads">0</property>
-    </filter>
-  </chain>
+    <property name="mlt_service">qimage</property>
+    <property name="shotcut:caption">Slate PS5 logo — pure RGBA centred over CAPTURED ON PS5</property>
+  </producer>
   <playlist id="slate_ps5_track">
     <property name="shotcut:video">1</property>
-    <property name="shotcut:name">V4 — Slate PS5 logo (Lighten)</property>
+    <property name="shotcut:name">V4 — Slate PS5 logo (RGBA)</property>
     <blank length="731" />
-    <entry producer="slate_ps5" in="2432" out="2510" />
+    <entry producer="slate_ps5_logo" in="0" out="78" />
     <blank length="90" />
   </playlist>
   <chain id="clip18_fade" out="00:01:29.133">
@@ -1635,7 +1575,7 @@
     <property name="audio_index">-1</property>
     <property name="video_index">0</property>
     <property name="mute_on_pause">0</property>
-    <property name="shotcut:caption">Logo reveal tail (fades out over the glide)</property>
+    <property name="shotcut:caption">Settled logo tail (zero-ghost dissolve into dusk glide)</property>
     <property name="shotcut:skipConvert">1</property>
     <property name="vstream">0</property>
     <property name="astream">-1</property>
@@ -1685,9 +1625,9 @@
   <playlist id="logo_dissolve_track">
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V5 — Logo dissolve</property>
-    <blank length="661" />
-    <entry producer="clip18_fade" in="2310" out="2313" />
-    <blank length="235" />
+    <blank length="677" />
+    <entry producer="clip18_fade" in="2326" out="2333" />
+    <blank length="215" />
   </playlist>
   <tractor id="tractor0" title="Shotcut version 26.9.28" in="00:00:00.000" out="00:00:29.967">
     <property name="shotcut">1</property>
@@ -1696,7 +1636,7 @@
     <property name="shotcut:trackHeight">80</property>
     <property name="shotcut:scaleFactor">3.2</property>
     <property name="shotcut:name">Grand Theft Auto VI Launch Trailer (Claude's Version)</property>
-    <property name="shotcut:projectNotes">Grand Theft Auto VI Launch Trailer (Claude's Version), V7.1. Exactly 900 frames at 30 fps, 3840x2160. Music: studio track Flower In A Hurricane, reworked from Demucs stems (Editing/REMIX_NOTES.md, Editing/V7_1_NOTES.md). Voices: trailer dialogue and voiceover with the song subtracted, then cleaned with Demucs. The PlayStation bumper starts at 27.000 s with its own audio. Keep the Media folder beside this project.</property>
+    <property name="shotcut:projectNotes">Grand Theft Auto VI Launch Trailer (Claude's Version), V7.2. Exactly 900 frames at 30 fps, 3840x2160. Music: studio track Flower In A Hurricane reworked from Demucs stems — Chorus 1 into a neon-club break and Verse 2 ('Let's take it fast, just like a flash ... like a second chance!'), resolving on the instrumental downbeat for the logo and natural breakdown into the PlayStation chime (Editing/V7_2_NOTES.md). Voices: cleaned dialogue (car tire screech at 2 s removed) and clean broadcast voiceover. Visual polish: zero-ghosting settled logo dissolve, motion-tracked slate clean plate, pure RGBA PS5 logo. Keep the Media folder beside this project.</property>
     <property name="shotcut:skipConvert">0</property>
     <property name="shotcut:processingMode">Native8Cpu</property>
     <track producer="background" />
@@ -1763,13 +1703,14 @@
     <transition id="transition_slate_ps5_track" out="00:00:29.967">
       <property name="a_track">0</property>
       <property name="b_track">6</property>
-      <property name="compositing">17</property>
+      <property name="compositing">0</property>
       <property name="distort">0</property>
       <property name="rotate_center">0</property>
       <property name="mlt_service">qtblend</property>
       <property name="always_active">1</property>
+      <property name="rect">735=0 0 3840 2160 0;745=0 0 3840 2160 1</property>
     </transition>
-    <transition id="transition_logo_dissolve" out="899">
+    <transition id="transition_logo_dissolve" out="00:00:29.967">
       <property name="a_track">0</property>
       <property name="b_track">7</property>
       <property name="compositing">0</property>
@@ -1777,7 +1718,7 @@
       <property name="rotate_center">0</property>
       <property name="mlt_service">qtblend</property>
       <property name="always_active">1</property>
-      <property name="rect">661=0 0 3840 2160 1;664=0 0 3840 2160 0</property>
+      <property name="rect">677=0 0 3840 2160 1;684=0 0 3840 2160 0</property>
     </transition>
   </tractor>
 </mlt>
