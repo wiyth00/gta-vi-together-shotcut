@@ -56,3 +56,4 @@ Song sections were chosen for what is on screen rather than following the traile
 | 21.567 | Logo → slate | Carries straight on, on the bar, into the song's full-band instrumental (song ~111.9 s, no vocals). It eases down 6 dB over 21.85–23.0 s and holds there under the voiceover, with the drums still driving. It drops another 4 dB into “Play has no limits” and is gone as the PlayStation chime starts at 27.68 s. |
 
 V7.1 changed the logo transition, the cut points after 9.5 s and the ending of this table; see [V7_1_NOTES.md](V7_1_NOTES.md).
+V7.2 replaced the audio bed with `Media/Trailer_Audio_Claude_Score_V7_2.wav` (Chorus 1 + neon-club break + Verse 2 “Let's take it fast…” + cleaned voices) and fixed the logo dissolve and end slate; see [V7_2_NOTES.md](V7_2_NOTES.md).
